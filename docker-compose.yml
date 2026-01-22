@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - DENO_ENV=production
+    volumes:
+      - ./papers:/app/papers
+    networks:
+      - scholarsync-network
+
+  bot:
+    build:
+      context: ./bot
+      dockerfile: Dockerfile
+    environment:
+      - TARGET_URL=http://web:8000
+      - FLAG_FILE=/app/flag.txt
+    volumes:
+      - ./bot/flag.txt:/app/flag.txt:ro
+    depends_on:
+      - web
+    networks:
+      - scholarsync-network
+
+networks:
+  scholarsync-network:
+    driver: bridge

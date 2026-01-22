@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(deno --version:*)",
+      "Bash(deno run:*)",
+      "Bash(deno cache:*)"
+    ],
+    "additionalDirectories": [
+      "/Users/leejeongmin/m0d0ri205/war_game_make/mypage-SPA/routes/api"
+    ]
+  }
+}

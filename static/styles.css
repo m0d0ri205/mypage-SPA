@@ -1,0 +1,346 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #eee;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: 40px 0;
+  border-bottom: 1px solid #333;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #00d9ff;
+}
+
+.header p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+/* Navigation */
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 0;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background: #00d9ff;
+  color: #1a1a2e;
+}
+
+.btn-primary:hover {
+  background: #00b8d9;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #00d9ff;
+  border: 2px solid #00d9ff;
+}
+
+.btn-secondary:hover {
+  background: rgba(0, 217, 255, 0.1);
+}
+
+/* Features */
+.features {
+  padding: 40px 0;
+}
+
+.features h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #333;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: #00d9ff;
+}
+
+.feature-card .icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  color: #00d9ff;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  color: #888;
+}
+
+/* Recent Papers */
+.recent-papers {
+  padding: 40px 0;
+}
+
+.recent-papers h2 {
+  margin-bottom: 20px;
+}
+
+/* Editor Page */
+.editor-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  height: calc(100vh - 200px);
+  padding: 20px 0;
+}
+
+.editor-panel, .preview-panel {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  border: 1px solid #333;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-header {
+  padding: 15px 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-bottom: 1px solid #333;
+  font-weight: 600;
+  color: #00d9ff;
+}
+
+.editor-textarea {
+  flex: 1;
+  width: 100%;
+  padding: 20px;
+  background: transparent;
+  border: none;
+  color: #eee;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 14px;
+  resize: none;
+  outline: none;
+}
+
+.preview-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.preview-content h1, .preview-content h2, .preview-content h3 {
+  color: #00d9ff;
+  margin: 20px 0 10px;
+}
+
+.preview-content p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.preview-content code {
+  background: rgba(0, 217, 255, 0.1);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.preview-content pre {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+/* Paper View */
+.paper-view {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.paper-title {
+  font-size: 2rem;
+  color: #00d9ff;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #333;
+}
+
+.paper-content {
+  line-height: 1.8;
+}
+
+.paper-content h1, .paper-content h2, .paper-content h3 {
+  color: #00d9ff;
+  margin: 30px 0 15px;
+}
+
+.paper-content p {
+  margin: 15px 0;
+}
+
+/* Review Panel */
+.review-panel {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.review-panel h3 {
+  color: #00d9ff;
+  margin-bottom: 15px;
+}
+
+.review-form textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #eee;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+.review-list {
+  margin-top: 20px;
+}
+
+.review-item {
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border-left: 3px solid #00d9ff;
+}
+
+/* Form Elements */
+input[type="text"], input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #eee;
+  margin-bottom: 15px;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #00d9ff;
+}
+
+/* Paper List */
+.paper-list {
+  display: grid;
+  gap: 15px;
+}
+
+.paper-item {
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.paper-item:hover {
+  border-color: #00d9ff;
+}
+
+.paper-item a {
+  color: #00d9ff;
+  text-decoration: none;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  color: #666;
+}
+
+/* Toolbar */
+.toolbar {
+  display: flex;
+  gap: 10px;
+  padding: 15px 20px;
+  background: rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid #333;
+}
+
+.toolbar input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .editor-container {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+}
