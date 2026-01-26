@@ -1,1 +1,1 @@
-CTF{qu4ntum_c0mput1ng_br34kthr0ugh_2025}
+CTF{flag_flag_flag}
